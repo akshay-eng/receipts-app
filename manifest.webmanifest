@@ -1,0 +1,10 @@
+{
+  "name": "Receipts",
+  "short_name": "Receipts",
+  "description": "Every feud, in order. With receipts.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f2ed",
+  "theme_color": "#f4f2ed",
+  "icons": [{ "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
